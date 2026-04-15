@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CrisisLens AI</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Crisis intelligence for Iran and global spillover</p>
+          <h1>CrisisLens AI</h1>
+          <p class="lede">
+            Track multi-source events, compare evidence, and query cross-domain impacts across
+            maritime, energy, cyber, diplomacy, and nuclear risk.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <div class="action-stack">
+            <button id="refreshBootstrap">Reload bootstrap intelligence</button>
+            <button id="refreshLive" class="secondary">Run live provider ingest</button>
+          </div>
+          <span id="refreshStatus" class="muted">Ready</span>
+        </div>
+      </header>
+
+      <section class="metrics" id="metrics"></section>
+
+      <section class="panel ask-panel">
+        <div class="panel-header">
+          <h2>Ask Grounded AI</h2>
+          <p>Questions are answered only from ingested events and article citations.</p>
+        </div>
+        <form id="askForm" class="ask-form">
+          <input
+            id="questionInput"
+            type="text"
+            placeholder="Example: What are the latest risks around Hormuz and energy shipping?"
+            autocomplete="off"
+          />
+          <button type="submit">Ask</button>
+        </form>
+        <div id="askResult" class="ask-result empty">No question asked yet.</div>
+      </section>
+
+      <section class="workspace">
+        <div class="panel event-panel">
+          <div class="panel-header">
+            <h2>Active Events</h2>
+            <div class="filters">
+              <input id="searchInput" type="search" placeholder="Search events" />
+              <select id="categoryFilter">
+                <option value="">All categories</option>
+                <option value="military">Military</option>
+                <option value="energy">Energy</option>
+                <option value="cyber">Cyber</option>
+                <option value="nuclear">Nuclear</option>
+                <option value="misinformation">Misinformation</option>
+                <option value="diplomacy">Diplomacy</option>
+              </select>
+            </div>
+          </div>
+          <div id="eventsList" class="event-list"></div>
+        </div>
+
+        <div class="panel detail-panel">
+          <div id="eventDetail" class="detail-empty">
+            Select an event to inspect claims, citations, and impact vectors.
+          </div>
+        </div>
+      </section>
+
+      <section class="grid-lower">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Source Registry</h2>
+            <p>Reliability tiering and official-source coverage.</p>
+          </div>
+          <div id="sourceList" class="source-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Pipeline Runs</h2>
+            <p>Most recent ingest and event rebuild activity.</p>
+          </div>
+          <div id="runList" class="run-list"></div>
+        </div>
+      </section>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

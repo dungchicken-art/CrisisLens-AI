@@ -1,0 +1,14 @@
+services:
+  crisislens:
+    build:
+      context: .
+    container_name: crisislens-ai
+    ports:
+      - "8000:8000"
+    environment:
+      CRISISLENS_DB_PATH: /app/data/crisislens.db
+      CRISISLENS_BOOTSTRAP_ON_START: "true"
+      CRISISLENS_DEFAULT_QUERY: Iran OR Hormuz OR Bushehr OR cyber
+    volumes:
+      - ./data:/app/data
+

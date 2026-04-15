@@ -1,0 +1,515 @@
+{
+  "articles": [
+    {
+      "id": "ap-blockade-ports-20260415",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-ap",
+        "name": "AP News",
+        "source_type": "news",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://apnews.com/"
+      },
+      "url": "https://apnews.com/article/2595edb52849560135f352ca5746ed85",
+      "title": "US blockade enforcement around Iranian ports tightens regional shipping pressure",
+      "summary": "AP reporting indicates enforcement activity around Iranian ports is forcing carriers and insurers to reassess route exposure across the Gulf.",
+      "body": "Shipping operators are adjusting schedules, costs, and security postures as blockade enforcement increases around Iranian ports.",
+      "language": "en",
+      "region": "Middle East",
+      "published_at": "2026-04-15T08:20:00+00:00",
+      "tags": ["military", "maritime", "ports", "shipping"],
+      "claim": {
+        "actor": "United States",
+        "action": "enforced blockade measures near",
+        "target": "Iranian ports",
+        "location": "Gulf",
+        "occurred_at": "2026-04-15T08:20:00+00:00",
+        "polarity": "reported",
+        "confidence": 0.78,
+        "sentence": "Enforcement around Iranian ports increased and shipping risk moved higher."
+      }
+    },
+    {
+      "id": "ap-ai-propaganda-20260409",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-ap",
+        "name": "AP News",
+        "source_type": "news",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://apnews.com/"
+      },
+      "url": "https://apnews.com/article/6622aa77b833cbd470b53ed7d43be9bd",
+      "title": "Pro-Iran influence networks use AI-generated content to shape the war narrative online",
+      "summary": "AP reporting describes meme operations, automated media, and influence accounts amplifying coordinated narratives around the conflict.",
+      "body": "The information layer of the crisis is increasingly shaped by AI-generated media, meme warfare, and coordinated amplification.",
+      "language": "en",
+      "region": "Global",
+      "published_at": "2026-04-09T14:30:00+00:00",
+      "tags": ["ai", "misinformation", "propaganda", "narrative"],
+      "claim": {
+        "actor": "Iran",
+        "action": "amplified AI-generated narratives across",
+        "target": "online war discourse",
+        "location": "Regional",
+        "occurred_at": "2026-04-09T14:30:00+00:00",
+        "polarity": "reported",
+        "confidence": 0.67,
+        "sentence": "AI-assisted content was used to push conflict narratives online."
+      }
+    },
+    {
+      "id": "ap-cyber-hospitals-20260331",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-ap",
+        "name": "AP News",
+        "source_type": "news",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://apnews.com/"
+      },
+      "url": "https://apnews.com/article/47fc34e48f2f952583d14b6c0664fc37",
+      "title": "Hospitals and digital infrastructure caught in the cyber layer of the Iran conflict",
+      "summary": "AP reporting details hacks, spyware, and network pressure affecting civilian and operational systems tied to the crisis.",
+      "body": "Cyber operations are no longer peripheral to the conflict and now affect institutions such as hospitals and data systems.",
+      "language": "en",
+      "region": "Middle East",
+      "published_at": "2026-03-31T18:05:00+00:00",
+      "tags": ["cyber", "hospitals", "spyware", "infrastructure"],
+      "claim": {
+        "actor": "Regional actors",
+        "action": "targeted",
+        "target": "civilian and digital infrastructure",
+        "location": "Regional",
+        "occurred_at": "2026-03-31T18:05:00+00:00",
+        "polarity": "reported",
+        "confidence": 0.71,
+        "sentence": "Cyber pressure on hospitals and digital systems is embedded in the wider conflict."
+      }
+    },
+    {
+      "id": "iaea-bushehr-20260404",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-iaea",
+        "name": "IAEA",
+        "source_type": "official",
+        "reliability_tier": "A",
+        "is_official": true,
+        "homepage": "https://www.iaea.org/newscenter"
+      },
+      "url": "https://www-news.iaea.org/ErfView.aspx?mId=ad230708-00b1-4451-80dd-90c23e84cd28",
+      "title": "IAEA says a projectile struck near the Bushehr nuclear power plant perimeter",
+      "summary": "The agency reported an incident near Bushehr and emphasized the need to avoid any action that could endanger nuclear safety.",
+      "body": "The agency highlighted the sensitivity of operations around Bushehr and the need for restraint near nuclear infrastructure.",
+      "language": "en",
+      "region": "Iran",
+      "published_at": "2026-04-04T10:15:00+00:00",
+      "tags": ["nuclear", "bushehr", "official", "safety"],
+      "claim": {
+        "actor": "IAEA",
+        "action": "reported projectile impact near",
+        "target": "Bushehr plant perimeter",
+        "location": "Bushehr",
+        "occurred_at": "2026-04-04T10:15:00+00:00",
+        "polarity": "verified",
+        "confidence": 0.93,
+        "sentence": "A projectile impacted near the Bushehr plant perimeter and raised nuclear safety concerns."
+      }
+    },
+    {
+      "id": "iaea-verification-20260412",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-iaea",
+        "name": "IAEA",
+        "source_type": "official",
+        "reliability_tier": "A",
+        "is_official": true,
+        "homepage": "https://www.iaea.org/newscenter"
+      },
+      "url": "https://www.iaea.org/newscenter#verification-iran-20260412",
+      "title": "IAEA officials stress the need for detailed verification arrangements around the Iran file",
+      "summary": "Agency messaging stresses that inspection access and verifiable safeguards remain central to reducing escalation risk.",
+      "body": "Verification credibility remains a major stabilizer in the crisis as diplomatic and military pressure build simultaneously.",
+      "language": "en",
+      "region": "Global",
+      "published_at": "2026-04-12T09:10:00+00:00",
+      "tags": ["nuclear", "verification", "official", "diplomacy"],
+      "claim": {
+        "actor": "IAEA",
+        "action": "called for detailed verification on",
+        "target": "the Iran file",
+        "location": "Regional",
+        "occurred_at": "2026-04-12T09:10:00+00:00",
+        "polarity": "verified",
+        "confidence": 0.89,
+        "sentence": "Detailed verification measures were framed as essential for de-escalation."
+      }
+    },
+    {
+      "id": "cisa-iran-cyber-20260411",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-cisa",
+        "name": "CISA",
+        "source_type": "official",
+        "reliability_tier": "A",
+        "is_official": true,
+        "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories"
+      },
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "title": "CISA warns operators to harden defenses against Iran-linked cyber activity",
+      "summary": "US cyber defense guidance highlights the need for monitoring, segmentation, and credential protection amid heightened regional tension.",
+      "body": "Critical infrastructure operators were advised to strengthen controls and review exposure to Iran-linked cyber tactics.",
+      "language": "en",
+      "region": "United States",
+      "published_at": "2026-04-11T16:00:00+00:00",
+      "tags": ["cyber", "official", "critical-infrastructure", "alert"],
+      "claim": {
+        "actor": "CISA",
+        "action": "warned",
+        "target": "critical infrastructure operators",
+        "location": "United States",
+        "occurred_at": "2026-04-11T16:00:00+00:00",
+        "polarity": "verified",
+        "confidence": 0.9,
+        "sentence": "Operators were urged to harden defenses against Iran-linked cyber activity."
+      }
+    },
+    {
+      "id": "un-maritime-concern-20260414",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-un",
+        "name": "UN News",
+        "source_type": "official",
+        "reliability_tier": "A",
+        "is_official": true,
+        "homepage": "https://news.un.org/en/"
+      },
+      "url": "https://news.un.org/en/#shipping-risk-20260414",
+      "title": "UN officials urge restraint as Gulf shipping risk spills into food and energy markets",
+      "summary": "UN messaging links maritime insecurity to wider consequences for energy prices, insurance costs, and humanitarian supply chains.",
+      "body": "International agencies are concerned that shipping disruption can quickly flow into higher energy and food vulnerability.",
+      "language": "en",
+      "region": "Global",
+      "published_at": "2026-04-14T12:40:00+00:00",
+      "tags": ["diplomacy", "maritime", "energy", "official"],
+      "claim": {
+        "actor": "UN",
+        "action": "warned about",
+        "target": "spillover from Gulf shipping risk",
+        "location": "Gulf",
+        "occurred_at": "2026-04-14T12:40:00+00:00",
+        "polarity": "verified",
+        "confidence": 0.86,
+        "sentence": "Shipping insecurity was linked to broader energy and humanitarian impacts."
+      }
+    },
+    {
+      "id": "eia-hormuz-risk-20260413",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-eia",
+        "name": "EIA",
+        "source_type": "official",
+        "reliability_tier": "A",
+        "is_official": true,
+        "homepage": "https://www.eia.gov/todayinenergy/"
+      },
+      "url": "https://www.eia.gov/todayinenergy/",
+      "title": "Energy analysts track renewed vulnerability around Strait of Hormuz transit flows",
+      "summary": "Energy reporting stresses that any sustained disruption around Hormuz would quickly influence crude flows, freight pricing, and refinery planning.",
+      "body": "The Strait of Hormuz remains a key energy chokepoint and renewed instability there has immediate market implications.",
+      "language": "en",
+      "region": "Global",
+      "published_at": "2026-04-13T07:30:00+00:00",
+      "tags": ["energy", "hormuz", "shipping", "oil"],
+      "claim": {
+        "actor": "EIA",
+        "action": "assessed vulnerability in",
+        "target": "Hormuz transit flows",
+        "location": "Strait of Hormuz",
+        "occurred_at": "2026-04-13T07:30:00+00:00",
+        "polarity": "verified",
+        "confidence": 0.88,
+        "sentence": "Disruption around Hormuz would quickly influence crude and freight flows."
+      }
+    },
+    {
+      "id": "ap-tanker-insurance-20260414",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-ap",
+        "name": "AP News",
+        "source_type": "news",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://apnews.com/"
+      },
+      "url": "https://apnews.com/hub/business",
+      "title": "Tanker insurance premiums climb as carriers reassess Gulf exposure",
+      "summary": "Market reporting shows marine insurance and freight premiums moving higher as operators price in blockade and strike risk.",
+      "body": "Insurance pricing became another transmission channel from the conflict into global shipping costs.",
+      "language": "en",
+      "region": "Global",
+      "published_at": "2026-04-14T09:45:00+00:00",
+      "tags": ["energy", "maritime", "shipping", "insurance"],
+      "claim": {
+        "actor": "Shipping Operators",
+        "action": "repriced exposure to",
+        "target": "Gulf shipping lanes",
+        "location": "Strait of Hormuz",
+        "occurred_at": "2026-04-14T09:45:00+00:00",
+        "polarity": "reported",
+        "confidence": 0.73,
+        "sentence": "Insurance and freight costs rose as Gulf exposure was repriced."
+      }
+    },
+    {
+      "id": "ap-oil-market-20260415",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-ap",
+        "name": "AP News",
+        "source_type": "news",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://apnews.com/"
+      },
+      "url": "https://apnews.com/hub/world-news",
+      "title": "Oil traders watch whether the latest Iran pressure campaign becomes a sustained supply shock",
+      "summary": "Market reporting suggests traders are balancing immediate risk premiums against uncertainty over how long the disruption could last.",
+      "body": "Pricing has moved on risk perception, but traders are still testing whether physical supply disruption will persist.",
+      "language": "en",
+      "region": "Global",
+      "published_at": "2026-04-15T05:10:00+00:00",
+      "tags": ["energy", "oil", "market", "risk"],
+      "claim": {
+        "actor": "Energy markets",
+        "action": "priced risk around",
+        "target": "potential supply disruption",
+        "location": "Strait of Hormuz",
+        "occurred_at": "2026-04-15T05:10:00+00:00",
+        "polarity": "reported",
+        "confidence": 0.69,
+        "sentence": "Risk premiums increased while traders assessed whether supply disruption would persist."
+      }
+    },
+    {
+      "id": "mei-sanctions-talks-20260410",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-mei",
+        "name": "Middle East Institute",
+        "source_type": "analysis",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://www.mei.edu/"
+      },
+      "url": "https://www.mei.edu/#sanctions-diplomacy-20260410",
+      "title": "Analysts argue sanctions pressure is colliding with shrinking diplomatic space",
+      "summary": "Policy analysis suggests parallel tracks of coercion and diplomacy are compressing decision time for all sides in the Iran file.",
+      "body": "Analysts see a narrowing gap between sanctions logic and the need for a workable diplomatic off-ramp.",
+      "language": "en",
+      "region": "Global",
+      "published_at": "2026-04-10T11:25:00+00:00",
+      "tags": ["diplomacy", "sanctions", "analysis"],
+      "claim": {
+        "actor": "Policy analysts",
+        "action": "argued pressure is narrowing",
+        "target": "diplomatic space",
+        "location": "Regional",
+        "occurred_at": "2026-04-10T11:25:00+00:00",
+        "polarity": "reported",
+        "confidence": 0.63,
+        "sentence": "Sanctions pressure and diplomacy are moving on increasingly compressed timelines."
+      }
+    },
+    {
+      "id": "acled-regional-incidents-20260413",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-acled",
+        "name": "ACLED",
+        "source_type": "data",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://acleddata.com/"
+      },
+      "url": "https://acleddata.com/",
+      "title": "Structured incident data shows spillover pressure across multiple regional theaters",
+      "summary": "Conflict event data points to activity patterns that suggest the Iran crisis is interacting with adjacent fronts and maritime space.",
+      "body": "Structured event tracking shows spillover pressure beyond any single battlefield or city.",
+      "language": "en",
+      "region": "Middle East",
+      "published_at": "2026-04-13T13:00:00+00:00",
+      "tags": ["military", "data", "regional", "spillover"],
+      "claim": {
+        "actor": "ACLED",
+        "action": "tracked spillover across",
+        "target": "regional theaters",
+        "location": "Regional",
+        "occurred_at": "2026-04-13T13:00:00+00:00",
+        "polarity": "reported",
+        "confidence": 0.76,
+        "sentence": "Incident data indicated spillover across multiple regional theaters."
+      }
+    },
+    {
+      "id": "ap-missile-alert-20260414",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-ap",
+        "name": "AP News",
+        "source_type": "news",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://apnews.com/"
+      },
+      "url": "https://apnews.com/hub/middle-east",
+      "title": "Regional air defense and missile alerts intensify as crisis tempo rises",
+      "summary": "Air defense readiness and alerting have expanded as officials try to contain miscalculation across several theaters.",
+      "body": "The tempo of alerts suggests military planners are preparing for spillover and fast-moving escalation.",
+      "language": "en",
+      "region": "Middle East",
+      "published_at": "2026-04-14T17:35:00+00:00",
+      "tags": ["military", "missile", "alerts", "regional"],
+      "claim": {
+        "actor": "Regional actors",
+        "action": "raised air defense readiness amid",
+        "target": "escalating missile risk",
+        "location": "Regional",
+        "occurred_at": "2026-04-14T17:35:00+00:00",
+        "polarity": "reported",
+        "confidence": 0.74,
+        "sentence": "Air defense alerting increased across the region."
+      }
+    },
+    {
+      "id": "iaea-inspector-presence-20260415",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-iaea",
+        "name": "IAEA",
+        "source_type": "official",
+        "reliability_tier": "A",
+        "is_official": true,
+        "homepage": "https://www.iaea.org/newscenter"
+      },
+      "url": "https://www.iaea.org/newscenter#inspector-access-20260415",
+      "title": "IAEA maintains that inspector access remains central as escalation risk grows",
+      "summary": "Agency messaging continues to center on inspector presence, monitoring continuity, and avoidance of action near sensitive nuclear sites.",
+      "body": "Maintaining inspection continuity is treated as a critical stabilizer amid rising crisis tempo.",
+      "language": "en",
+      "region": "Iran",
+      "published_at": "2026-04-15T09:05:00+00:00",
+      "tags": ["nuclear", "inspection", "official", "monitoring"],
+      "claim": {
+        "actor": "IAEA",
+        "action": "maintained need for",
+        "target": "inspector access and monitoring",
+        "location": "Regional",
+        "occurred_at": "2026-04-15T09:05:00+00:00",
+        "polarity": "verified",
+        "confidence": 0.9,
+        "sentence": "Inspector access and monitoring continuity remain central to nuclear risk reduction."
+      }
+    },
+    {
+      "id": "ap-port-traffic-satellite-20260415",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-ap",
+        "name": "AP News",
+        "source_type": "news",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://apnews.com/"
+      },
+      "url": "https://apnews.com/hub/technology",
+      "title": "Satellite imagery suggests some port traffic adaptation despite tighter enforcement",
+      "summary": "Commercial imagery and shipping trackers indicate that rerouting and timing adjustments may be allowing limited continuity in traffic.",
+      "body": "Tighter enforcement has not stopped all port activity and adaptation behavior is becoming visible in commercial tracking signals.",
+      "language": "en",
+      "region": "Iran",
+      "published_at": "2026-04-15T11:15:00+00:00",
+      "tags": ["maritime", "ports", "satellite", "shipping"],
+      "contradiction_flag": true,
+      "claim": {
+        "actor": "Shipping Operators",
+        "action": "adapted routes and timing around",
+        "target": "port enforcement",
+        "location": "Gulf",
+        "occurred_at": "2026-04-15T11:15:00+00:00",
+        "polarity": "conflicting",
+        "confidence": 0.58,
+        "sentence": "Tracking data suggested some traffic continuity despite tighter enforcement."
+      }
+    },
+    {
+      "id": "un-deescalation-20260415",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-un",
+        "name": "UN News",
+        "source_type": "official",
+        "reliability_tier": "A",
+        "is_official": true,
+        "homepage": "https://news.un.org/en/"
+      },
+      "url": "https://news.un.org/en/#deescalation-20260415",
+      "title": "Diplomats renew calls for de-escalation to prevent broader regional and economic fallout",
+      "summary": "UN-linked diplomatic messaging stresses that rapid de-escalation is needed to contain cross-border economic and humanitarian consequences.",
+      "body": "Diplomatic channels are framed as essential to preventing military events from cascading into wider systemic shocks.",
+      "language": "en",
+      "region": "Global",
+      "published_at": "2026-04-15T06:50:00+00:00",
+      "tags": ["diplomacy", "de-escalation", "official", "global-impact"],
+      "claim": {
+        "actor": "UN",
+        "action": "called for",
+        "target": "de-escalation",
+        "location": "Regional",
+        "occurred_at": "2026-04-15T06:50:00+00:00",
+        "polarity": "verified",
+        "confidence": 0.84,
+        "sentence": "Diplomats renewed calls for de-escalation to avoid broader fallout."
+      }
+    },
+    {
+      "id": "mei-cyber-resilience-20260412",
+      "provider": "bootstrap",
+      "source": {
+        "id": "source-mei",
+        "name": "Middle East Institute",
+        "source_type": "analysis",
+        "reliability_tier": "B",
+        "is_official": false,
+        "homepage": "https://www.mei.edu/"
+      },
+      "url": "https://www.mei.edu/#cyber-resilience-20260412",
+      "title": "Analysts warn that cyber escalation is becoming a parallel front to kinetic pressure",
+      "summary": "Independent analysis argues that cyber disruption now acts as a pressure multiplier and can outlast short military spikes.",
+      "body": "Cyber operations are now tightly coupled to the pace and signaling logic of the wider crisis.",
+      "language": "en",
+      "region": "Global",
+      "published_at": "2026-04-12T18:25:00+00:00",
+      "tags": ["cyber", "analysis", "escalation"],
+      "claim": {
+        "actor": "Policy analysts",
+        "action": "warned cyber pressure could outlast",
+        "target": "kinetic spikes",
+        "location": "Regional",
+        "occurred_at": "2026-04-12T18:25:00+00:00",
+        "polarity": "reported",
+        "confidence": 0.65,
+        "sentence": "Cyber escalation is increasingly a durable parallel front."
+      }
+    }
+  ]
+}
